@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SSP Travels offers premium tour packages, luxury cabs, pilgrimage VIP packages, airport transfers, and customized vacations across India. Travel beyond expectations with our sanitised fleet.">
+    <title>SSP Travels | Luxury Tours, Comfortable Rides & Pilgrimage Packages</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Swiper CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">SSP <span>Travels</span></div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand navbar-brand-premium" href="index.html" id="navBrandLogo">
+                SSP <span>Travels</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <div class="toggler-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html" id="navLinkHome">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" id="navLinkAbout">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html" id="navLinkServices">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="packages.html" id="navLinkPackages">Tour Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fleet.html" id="navLinkFleet">Fleet</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html" id="navLinkGallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html" id="navLinkContact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-nav-book" href="booking.html" id="navBtnBook">Book a Ride</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer Offcanvas Navigation -->
+    <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header border-bottom border-secondary-subtle py-4">
+            <h5 class="offcanvas-title text-white" id="offcanvasNavbarLabel">SSP <span style="color:#D4AF37;">Travels</span></h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item my-2">
+                    <a class="nav-link active" href="index.html" id="mobNavLinkHome">Home</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="about.html" id="mobNavLinkAbout">About Us</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="services.html" id="mobNavLinkServices">Our Services</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="packages.html" id="mobNavLinkPackages">Tour Packages</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="fleet.html" id="mobNavLinkFleet">Our Fleet</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="gallery.html" id="mobNavLinkGallery">Gallery</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="contact.html" id="mobNavLinkContact">Contact Us</a>
+                </li>
+                <li class="nav-item mt-4">
+                    <a class="btn btn-nav-book w-100 m-0" href="booking.html" id="mobNavLinkBook">Book Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Full-screen Cinematic Hero Section -->
+    <section class="hero-slider-section">
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="hero-slide">
+                        <div class="hero-image-overlay"></div>
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1920" alt="Premium Travel Across India">
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="hero-slide">
+                        <div class="hero-image-overlay"></div>
+                        <img src="assets/images/tirupati.jpg" alt="VIP Temple Darshan Tours">
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="hero-slide">
+                        <div class="hero-image-overlay"></div>
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1920" alt="Luxury Travel Chauffeur Services">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-content-container text-center">
+            <div class="container">
+                <h1 class="hero-title" data-aos="fade-up" data-aos-duration="800">
+                    Travel <span>Beyond Expectations</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                    Luxury Tours, Comfortable Rides, Pilgrimage Packages & Customized Travel Experiences Across India
+                </p>
+                <div class="d-sm-flex justify-content-center gap-3 mb-5" data-aos="fade-up" data-aos-delay="400" data-aos-duration="800">
+                    <a href="packages.html" class="btn btn-gold-solid mb-3 mb-sm-0">Explore Packages</a>
+                    <a href="booking.html" class="btn btn-white-outline">Book a Ride</a>
+                </div>
+
+                <!-- Animated Glassmorphic Search Card -->
+                <div class="hero-search-wrapper" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1000">
+                    <div class="glass-search-card">
+                        <form action="booking.html" method="GET">
+                            <div class="row g-3 align-items-end text-start">
+                                <div class="col-md-3">
+                                    <div class="search-field-group">
+                                        <label>Destination</label>
+                                        <div class="search-input-wrapper">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                            <input type="text" name="package" placeholder="Where to? (e.g. Tirupati)" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="search-field-group">
+                                        <label>Travel Category</label>
+                                        <div class="search-input-wrapper">
+                                            <i class="fas fa-suitcase"></i>
+                                            <select name="service" id="heroServiceSelect">
+                                                <option value="pilgrimage">Pilgrimage Tour</option>
+                                                <option value="cab">Luxury Cab Rental</option>
+                                                <option value="airport">Airport Transfer</option>
+                                                <option value="corporate">Corporate Commute</option>
+                                                <option value="vacation">Custom Holiday</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="search-field-group">
+                                        <label>Travel Date</label>
+                                        <div class="search-input-wrapper">
+                                            <i class="fas fa-calendar-alt"></i>
+                                            <input type="date" name="date" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <button type="submit" class="btn-premium-search">
+                                        <i class="fas fa-search"></i> Find Services
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Services Showcase -->
+    <section class="section-premium bg-white" id="servicesSection">
+        <div class="container">
+            <div class="section-title-wrapper text-center" data-aos="fade-up">
+                <span class="section-subtitle">Premium Offerings</span>
+                <h2 class="section-title text-dark">Elite Services Tailored for You</h2>
+                <div class="section-title-divider"></div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fas fa-gopuram"></i>
+                        </div>
+                        <h3>Pilgrimage Tours</h3>
+                        <p>Experience seamless spirituality. Temple tours to legendary destinations like Tirupati, with VIP darshan and logistics assistance.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Luxury Cabs</h3>
+                        <p>Travel in supreme comfort. Hire our professionally chauffeured Sedans, SUVs, Innova Crystas, and high-end Tempo Travellers.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                        <h3>Airport Transfers</h3>
+                        <p>Punctual pickup and drop-off solutions. Start or end your journey peacefully with our premium airport transfer fleet.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Corporate Travel</h3>
+                        <p>Streamlined logistics for enterprises. Executive transport, delegate events management, and corporate retreat drives.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3>Family Vacations</h3>
+                        <p>Create unforgettable memories. Bespoke family itineraries, accommodation coordination, and premium transport.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Group Tours</h3>
+                        <p>Comfortable mass transportation. Safe, air-conditioned mini-coaches and coaches for extended family outings or sightseeing tours.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why SSP Travels -->
+    <section class="section-premium section-dark">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                    <span class="section-subtitle">The SSP Advantage</span>
+                    <h2 class="section-title text-white">Why Select SSP Travels For Your Next Journey?</h2>
+                    <p class="text-white-50 mb-4">We are redefining premium travels across India. With strict safety standards, luxury fleet elements, transparent pricing, and 24/7 dedicated support, we guarantee stress-free travel comfort.</p>
+                    <a href="about.html" class="btn btn-gold-solid">Learn More About Us</a>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row g-4">
+                        <div class="col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="why-icon-card">
+                                <div class="why-icon"><i class="fas fa-user-shield"></i></div>
+                                <h4>Professional Drivers</h4>
+                                <p>Highly trained, police-verified chauffeurs with flawless route knowledge and hospitality standards.</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                            <div class="why-icon-card">
+                                <div class="why-icon"><i class="fas fa-satellite-dish"></i></div>
+                                <h4>GPS Enabled Vehicles</h4>
+                                <p>Real-time vehicle tracking systems for client security, safety telemetry, and emergency backup.</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                            <div class="why-icon-card">
+                                <div class="why-icon"><i class="fas fa-headset"></i></div>
+                                <h4>24/7 Support Desk</h4>
+                                <p>Around-the-clock booking adjustments, client coordination, and on-trip live assistance.</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                            <div class="why-icon-card">
+                                <div class="why-icon"><i class="fas fa-spray-can-sparkles"></i></div>
+                                <h4>Sanitized Fleet</h4>
+                                <p>Vehicles undergo complete sanitization, vacuuming, and fresh scent air conditioning before every ride.</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6" data-aos="fade-up" data-aos-delay="500">
+                            <div class="why-icon-card">
+                                <div class="why-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                                <h4>Transparent Pricing</h4>
+                                <p>Zero hidden charges, upfront transparent quotes, tolls and state tax estimations integrated directly.</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6" data-aos="fade-up" data-aos-delay="600">
+                            <div class="why-icon-card">
+                                <div class="why-icon"><i class="fas fa-clock"></i></div>
+                                <h4>On-Time Service</h4>
+                                <p>Punctual pick-ups. Our chauffeurs report 15 minutes before the departure time at your doorstep.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Packages -->
+    <section class="section-premium bg-light" id="packagesSection">
+        <div class="container">
+            <div class="section-title-wrapper text-center" data-aos="fade-up">
+                <span class="section-subtitle">Exquisite Travels</span>
+                <h2 class="section-title text-dark">Featured Tour Packages</h2>
+                <div class="section-title-divider"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Package 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card">
+                        <div class="package-image-box">
+                            <span class="package-badge">VIP Pilgrimage</span>
+                            <img src="assets/images/tirupati.jpg" alt="Tirupati Premium Darshan">
+                        </div>
+                        <div class="package-details-box">
+                            <div class="package-meta">
+                                <span><i class="far fa-clock"></i> 1 Day</span>
+                                <span><i class="fas fa-star"></i> 4.9 (480 reviews)</span>
+                            </div>
+                            <h3 class="package-title">Tirupati Premium Darshan</h3>
+                            <ul class="package-highlights">
+                                <li><i class="fas fa-check"></i> Special Entry Ticket Included</li>
+                                <li><i class="fas fa-check"></i> Sanitized Sedan/SUV Ride</li>
+                                <li><i class="fas fa-check"></i> VIP Guide & Laddu Prasadam</li>
+                            </ul>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    Starting from
+                                    <span>₹9,500</span>
+                                </div>
+                                <a href="contact.html?package=Tirupati%20Premium%20Darshan" class="btn btn-package-enquiry">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card">
+                        <div class="package-image-box">
+                            <span class="package-badge">Temple Circuit</span>
+                            <img src="assets/images/tirupati_srikalahasti.jpg" alt="Tirupati + Srikalahasti">
+                        </div>
+                        <div class="package-details-box">
+                            <div class="package-meta">
+                                <span><i class="far fa-clock"></i> 2 Days</span>
+                                <span><i class="fas fa-star"></i> 4.8 (320 reviews)</span>
+                            </div>
+                            <h3 class="package-title">Tirupati + Srikalahasti Tour</h3>
+                            <ul class="package-highlights">
+                                <li><i class="fas fa-check"></i> Two Historic Temples covered</li>
+                                <li><i class="fas fa-check"></i> Luxury Hotel Night Stay</li>
+                                <li><i class="fas fa-check"></i> VIP Darshan Assistance</li>
+                            </ul>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    Starting from
+                                    <span>₹15,000</span>
+                                </div>
+                                <a href="contact.html?package=Tirupati%20%2B%20Srikalahasti%20Tour" class="btn btn-package-enquiry">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card">
+                        <div class="package-image-box">
+                            <span class="package-badge">Custom Vacation</span>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Brihadisvara_Temple%2C_Thanjavur%2C_Tamil_Nadu%2C_India_%282017%29.jpg/500px-Brihadisvara_Temple%2C_Thanjavur%2C_Tamil_Nadu%2C_India_%282017%29.jpg" alt="South India Temple Circuit">
+                        </div>
+                        <div class="package-details-box">
+                            <div class="package-meta">
+                                <span><i class="far fa-clock"></i> 5 Days</span>
+                                <span><i class="fas fa-star"></i> 4.9 (150 reviews)</span>
+                            </div>
+                            <h3 class="package-title">South India Temple Circuit</h3>
+                            <ul class="package-highlights">
+                                <li><i class="fas fa-check"></i> Madurai, Rameshwaram, Kanyakumari</li>
+                                <li><i class="fas fa-check"></i> Chauffeur driven Toyota Innova</li>
+                                <li><i class="fas fa-check"></i> Premium Accommodation & Breakfast</li>
+                            </ul>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    Starting from
+                                    <span>₹34,500</span>
+                                </div>
+                                <a href="contact.html?package=South%20India%20Temple%20Circuit" class="btn btn-package-enquiry">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="packages.html" class="btn btn-gold-solid">View All Tour Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Showcase Section -->
+    <section class="section-premium bg-white" id="fleetSection">
+        <div class="container">
+            <div class="section-title-wrapper text-center" data-aos="fade-up">
+                <span class="section-subtitle">Luxury Fleet</span>
+                <h2 class="section-title text-dark">Comfortable & Premium Rides</h2>
+                <div class="section-title-divider"></div>
+            </div>
+
+            <div class="fleet-carousel-container" data-aos="fade-up">
+                <div class="swiper fleet-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Vehicle 1: Sedan -->
+                        <div class="swiper-slide">
+                            <div class="fleet-card">
+                                <div class="fleet-image-box">
+                                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=600" alt="Executive Sedan">
+                                </div>
+                                <div class="fleet-details">
+                                    <h3 class="fleet-title">Executive Sedan</h3>
+                                    <div class="fleet-type">Dzire / Etios / Accent</div>
+                                    <div class="fleet-specs-grid">
+                                        <div class="fleet-spec-item"><i class="fas fa-users"></i> 4 Passengers</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-suitcase"></i> 2 Bags</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-wind"></i> Full AC</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-wifi"></i> Free Wi-Fi</div>
+                                    </div>
+                                    <div class="fleet-footer">
+                                        <div class="fleet-rate">
+                                            Rate starting from
+                                            <span>₹14 / km</span>
+                                        </div>
+                                        <a href="booking.html?vehicle=sedan" class="btn btn-fleet-book">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vehicle 2: SUV -->
+                        <div class="swiper-slide">
+                            <div class="fleet-card">
+                                <div class="fleet-image-box">
+                                    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=600" alt="Comfort SUV">
+                                </div>
+                                <div class="fleet-details">
+                                    <h3 class="fleet-title">Comfort SUV</h3>
+                                    <div class="fleet-type">Ertiga / Marazzo</div>
+                                    <div class="fleet-specs-grid">
+                                        <div class="fleet-spec-item"><i class="fas fa-users"></i> 6 Passengers</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-suitcase"></i> 3 Bags</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-wind"></i> Dual AC</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-wifi"></i> Free Wi-Fi</div>
+                                    </div>
+                                    <div class="fleet-footer">
+                                        <div class="fleet-rate">
+                                            Rate starting from
+                                            <span>₹18 / km</span>
+                                        </div>
+                                        <a href="booking.html?vehicle=suv" class="btn btn-fleet-book">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vehicle 3: Innova Crysta -->
+                        <div class="swiper-slide">
+                            <div class="fleet-card">
+                                <div class="fleet-image-box">
+                                    <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&q=80&w=600" alt="Innova Crysta">
+                                </div>
+                                <div class="fleet-details">
+                                    <h3 class="fleet-title">Innova Crysta</h3>
+                                    <div class="fleet-type">Toyota Innova Premium</div>
+                                    <div class="fleet-specs-grid">
+                                        <div class="fleet-spec-item"><i class="fas fa-users"></i> 7 Passengers</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-suitcase"></i> 4 Bags</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-snowflake"></i> Climate Control</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-bolt"></i> USB Chargers</div>
+                                    </div>
+                                    <div class="fleet-footer">
+                                        <div class="fleet-rate">
+                                            Rate starting from
+                                            <span>₹22 / km</span>
+                                        </div>
+                                        <a href="booking.html?vehicle=innovacrysta" class="btn btn-fleet-book">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vehicle 4: Tempo Traveller -->
+                        <div class="swiper-slide">
+                            <div class="fleet-card">
+                                <div class="fleet-image-box">
+                                    <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=600" alt="Tempo Traveller">
+                                </div>
+                                <div class="fleet-details">
+                                    <h3 class="fleet-title">Tempo Traveller</h3>
+                                    <div class="fleet-type">12 - 17 Seater Premium</div>
+                                    <div class="fleet-specs-grid">
+                                        <div class="fleet-spec-item"><i class="fas fa-users"></i> 14 Passengers</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-suitcase"></i> 8 Bags</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-wind"></i> Roof Blow AC</div>
+                                        <div class="fleet-spec-item"><i class="fas fa-tv"></i> LCD Monitor</div>
+                                    </div>
+                                    <div class="fleet-footer">
+                                        <div class="fleet-rate">
+                                            Rate starting from
+                                            <span>₹26 / km</span>
+                                        </div>
+                                        <a href="booking.html?vehicle=tempotraveller" class="btn btn-fleet-book">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slider controls -->
+                    <div class="swiper-pagination fleet-pagination"></div>
+                </div>
+                <!-- Navigation arrows -->
+                <div class="swiper-button-prev fleet-prev"></div>
+                <div class="swiper-button-next fleet-next"></div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="fleet.html" class="btn btn-gold-solid">Check Fleet Pricing & Details</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Statistics -->
+    <section class="statistics-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-counter-box">
+                        <div class="stat-number" data-target="10000">0+</div>
+                        <div class="stat-label">Happy Travelers</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-counter-box">
+                        <div class="stat-number" data-target="500">0+</div>
+                        <div class="stat-label">Monthly Bookings</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-counter-box">
+                        <div class="stat-number" data-target="100">0+</div>
+                        <div class="stat-label">Destinations</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-counter-box">
+                        <div class="stat-number" data-target="24">0/7</div>
+                        <div class="stat-label">Customer Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Experience Section (Testimonial Slider) -->
+    <section class="section-premium section-dark">
+        <div class="container">
+            <div class="section-title-wrapper text-center" data-aos="fade-up">
+                <span class="section-subtitle">Client Stories</span>
+                <h2 class="section-title text-white">Unforgettable Journeys</h2>
+                <div class="section-title-divider"></div>
+            </div>
+
+            <div class="swiper testimonial-swiper" data-aos="fade-up">
+                <div class="swiper-wrapper">
+                    <!-- Review 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <i class="fas fa-quote-right testimonial-quote-icon"></i>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Our Tirupati Pilgrimage Tour was exceptionally comfortable. From VIP Entry assistance to the polite driver, everything was handled flawlessly. Highly recommend SSP Travels for families."</p>
+                            <div class="testimonial-author-wrapper">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Ramakrishnan Iyer" class="testimonial-author-img">
+                                <div>
+                                    <h5 class="testimonial-author-name">Ramakrishnan Iyer</h5>
+                                    <p class="testimonial-author-role">Corporate VP, Chennai</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <i class="fas fa-quote-right testimonial-quote-icon"></i>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Booked an Innova Crysta for our weekend family trip. The car was spotless, smells clean and the GPS tracking made my family feel totally secure. Transparent billing with zero hidden costs!"</p>
+                            <div class="testimonial-author-wrapper">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="Priya Deshmukh" class="testimonial-author-img">
+                                <div>
+                                    <h5 class="testimonial-author-name">Priya Deshmukh</h5>
+                                    <p class="testimonial-author-role">Entrepreneur, Hyderabad</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <i class="fas fa-quote-right testimonial-quote-icon"></i>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="testimonial-text">"We regularly use SSP Travels for our corporate executive pickups. Chauffeurs are always early, highly professional, and comfortable driving style. Excellent airport transfer coordination."</p>
+                            <div class="testimonial-author-wrapper">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="Srinivas Rao" class="testimonial-author-img">
+                                <div>
+                                    <h5 class="testimonial-author-name">Srinivas Rao</h5>
+                                    <p class="testimonial-author-role">Logistics Head, Bangalore</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination testimonial-pagination mt-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Inspiration Section -->
+    <section class="section-premium bg-light">
+        <div class="container">
+            <div class="section-title-wrapper text-center" data-aos="fade-up">
+                <span class="section-subtitle">Wanderlust</span>
+                <h2 class="section-title text-dark">Travel Inspiration Across India</h2>
+                <div class="section-title-divider"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Inspiration Card 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="inspiration-card">
+                        <img src="assets/images/tirupati.jpg" alt="Divine Tirupati Temple" class="inspiration-img">
+                        <div class="inspiration-overlay">
+                            <span class="inspiration-tag">Pilgrimage</span>
+                            <h3>Divine Tirupati</h3>
+                            <p>Explore the spiritual core of Seven Hills with VIP accessibility features.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inspiration Card 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="inspiration-card">
+                        <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600" alt="Scenic South Coast" class="inspiration-img">
+                        <div class="inspiration-overlay">
+                            <span class="inspiration-tag">Coastal Escape</span>
+                            <h3>Historic Rameshwaram</h3>
+                            <p>Cross the iconic Pamban bridge to see the sacred coastal shrines.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inspiration Card 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="inspiration-card">
+                        <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&q=80&w=600" alt="Heritage Temple Circuits" class="inspiration-img">
+                        <div class="inspiration-overlay">
+                            <span class="inspiration-tag">Culture Heritage</span>
+                            <h3>Royal Mysore</h3>
+                            <p>Witness magnificent palaces and deep cultural heritage trails.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Process Section -->
+    <section class="section-premium bg-white">
+        <div class="container">
+            <div class="section-title-wrapper text-center" data-aos="fade-up">
+                <span class="section-subtitle">How It Works</span>
+                <h2 class="section-title text-dark">Book Your Chauffeur In 3 Steps</h2>
+                <div class="section-title-divider"></div>
+            </div>
+
+            <div class="row g-5 mt-2">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="process-step-card">
+                        <div class="process-step-num">1</div>
+                        <h4>Choose Service</h4>
+                        <p>Select from VIP Pilgrimage tours, Luxury cabs, Airport pickups, or Custom holidays packages.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-step-card">
+                        <div class="process-step-num">2</div>
+                        <h4>Confirm Details</h4>
+                        <p>Input travel date, pickup location, vehicle preferences, and finalize with custom passenger requests.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="process-step-card">
+                        <div class="process-step-num">3</div>
+                        <h4>Travel Comfortably</h4>
+                        <p>Receive chauffeur details, real-time tracking, and enjoy your luxury air-conditioned journey.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="section-premium bg-light" id="faqSection">
+        <div class="container">
+            <div class="section-title-wrapper text-center" data-aos="fade-up">
+                <span class="section-subtitle">Clarifications</span>
+                <h2 class="section-title text-dark">Frequently Asked Questions</h2>
+                <div class="section-title-divider"></div>
+            </div>
+
+            <div class="accordion accordion-premium" id="faqAccordion" data-aos="fade-up">
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What services are included in the Tirupati VIP Darshan package?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Our Tirupati package includes a sanitized luxury vehicle with chauffeur, booking of Special Entry Darshan Tickets (subject to availability/booking date), dynamic tour guidance, and coordinate pickup/drop locations. We also arrange the traditional laddu prasadam collection.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            How transparent is the pricing for car rentals?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Our pricing structure is completely transparent. The base rate includes vehicle rent, driver allowance, fuel, and standard luxury facilities. Tolls, state taxes, and parking fees are calculated and mentioned clearly in your final booking receipt. Zero hidden costs guaranteed.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Are your drivers verified and vehicles tracked?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes, security is a prime aspect of our luxury travels. All chauffeurs undergo criminal background checks, regular hospitality training, and driving safety evaluations. Each fleet unit is equipped with standard GPS tracking telemetry for safety updates.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            Can we customize our travel package on the go?
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Absolutely. We specialize in bespoke, customized luxury vacations. You can alter routes, extend durations, or add additional halts by contacting our 24/7 client relations desk during your journey.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-premium">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand navbar-brand-premium m-0 p-0" href="index.html">
+                        SSP <span>Travels</span>
+                    </a>
+                    <p class="footer-brand-desc">A premium luxury travel agency specializing in pilgrimage tours, corporate commute solutions, customizable vacation packages, and professional airport transfers across India.</p>
+                    <div class="contact-socials">
+                        <a href="#" class="contact-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="packages.html"><i class="fas fa-chevron-right"></i> Packages</a></li>
+                        <li><a href="fleet.html"><i class="fas fa-chevron-right"></i> Our Fleet</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Tour Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Pilgrimage VIP Packages</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Airport Commute Solutions</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Corporate Transport Portal</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Customized Family Trips</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Wedding Group Fleet</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Reach Us</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>SSP Travels HQ, Elite Block, Jubilee Hills Road, Hyderabad, Telangana, 500033</p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="tel:+919876543211">+91 98765 43211</a></p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p><a href="mailto:bookings@ssptravels.com">bookings@ssptravels.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="m-0">&copy; 2026 SSP Travels. All Rights Reserved. Designed for Luxury Travel Comfort.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="footer-bottom-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="index.html#faqSection">FAQs</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="whatsapp-float" aria-label="Chat with SSP Travels on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom Success Modal (Simulated Booking Feedback) -->
+    <div class="success-modal" id="successModal">
+        <div class="success-modal-content">
+            <div class="success-icon-box">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="mb-3 text-dark">Request Registered Successfully</h3>
+            <p class="text-muted mb-4">Your travel request has been logged. Our elite concierge team will review details and connect with you on phone/email within 15 minutes to confirm booking.</p>
+            <button type="button" class="btn btn-gold-solid px-5" id="closeSuccessBtn">Thank You</button>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js?v=1.1"></script>
+</body>
+</html>

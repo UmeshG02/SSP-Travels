@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Use our premium multi-step booking engine to book luxury rides, pilgrimage tours, or airport pickups instantly. Upfront transparent estimates.">
+    <title>Book a Ride | SSP Travels - Luxury Booking Engine</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">SSP <span>Travels</span></div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand navbar-brand-premium" href="index.html" id="navBrandLogo">
+                SSP <span>Travels</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <div class="toggler-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" id="navLinkHome">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" id="navLinkAbout">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html" id="navLinkServices">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="packages.html" id="navLinkPackages">Tour Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fleet.html" id="navLinkFleet">Fleet</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html" id="navLinkGallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html" id="navLinkContact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-nav-book active" href="booking.html" id="navBtnBook">Book a Ride</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer Offcanvas Navigation -->
+    <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header border-bottom border-secondary-subtle py-4">
+            <h5 class="offcanvas-title text-white" id="offcanvasNavbarLabel">SSP <span style="color:#D4AF37;">Travels</span></h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="index.html" id="mobNavLinkHome">Home</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="about.html" id="mobNavLinkAbout">About Us</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="services.html" id="mobNavLinkServices">Our Services</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="packages.html" id="mobNavLinkPackages">Tour Packages</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="fleet.html" id="mobNavLinkFleet">Our Fleet</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="gallery.html" id="mobNavLinkGallery">Gallery</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="contact.html" id="mobNavLinkContact">Contact Us</a>
+                </li>
+                <li class="nav-item mt-4">
+                    <a class="btn btn-nav-book w-100 m-0 active" href="booking.html" id="mobNavLinkBook">Book Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Inner Page Hero Banner -->
+    <section class="inner-hero-section">
+        <div class="inner-hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1920" class="inner-hero-bg" alt="SSP Travels Booking">
+        <div class="container inner-hero-content" data-aos="fade-right">
+            <h1 class="inner-hero-title">Book Your <span>Premium Journey</span></h1>
+            <ul class="breadcrumb-custom">
+                <li class="breadcrumb-item-custom"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-separator"><i class="fas fa-chevron-right"></i></li>
+                <li class="breadcrumb-item-custom active">Book Now</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Multi-Step Booking Form Section -->
+    <section class="section-premium bg-light" id="bookingSection">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-9 col-lg-10">
+                    
+                    <div class="booking-form-card" data-aos="fade-up">
+                        
+                        <!-- Steps Indicator -->
+                        <div class="booking-steps-indicator">
+                            <div class="booking-step-node active">
+                                <div class="booking-step-circle">1</div>
+                                <div class="booking-step-label">Service & Ride</div>
+                            </div>
+                            <div class="booking-step-node">
+                                <div class="booking-step-circle">2</div>
+                                <div class="booking-step-label">Journey Details</div>
+                            </div>
+                            <div class="booking-step-node">
+                                <div class="booking-step-circle">3</div>
+                                <div class="booking-step-label">Confirm Contact</div>
+                            </div>
+                        </div>
+
+                        <!-- Main Form -->
+                        <form id="premiumBookingForm" class="needs-validation" novalidate>
+                            
+                            <!-- STEP 1: Service & Ride Details -->
+                            <div class="booking-form-step active">
+                                <h4 class="text-dark fw-bold mb-4 font-heading border-bottom pb-2">Step 1: Choose Service & Vehicle Type</h4>
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <label for="bookingService" class="booking-form-label">Select Service Required</label>
+                                        <select class="form-select booking-form-control" id="bookingService" required>
+                                            <option value="" disabled selected>Select service...</option>
+                                            <option value="pilgrimage">Pilgrimage VIP Darshan Tour</option>
+                                            <option value="cab">Luxury Cab Rental</option>
+                                            <option value="airport">Airport Pickup / Drop-off</option>
+                                            <option value="corporate">Corporate Enterprise Transit</option>
+                                            <option value="vacation">Customized Vacation Drive</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="bookingVehicle" class="booking-form-label">Select Vehicle Preference</label>
+                                        <select class="form-select booking-form-control" id="bookingVehicle" required>
+                                            <option value="" disabled selected>Select vehicle...</option>
+                                            <option value="sedan">Executive Sedan (Dzire/Etios)</option>
+                                            <option value="suv">Comfort SUV (Ertiga/Marazzo)</option>
+                                            <option value="innovacrysta">Toyota Innova Crysta</option>
+                                            <option value="tempotraveller">Tempo Traveller (14-17 Seater)</option>
+                                            <option value="coach">Luxury Mini Coach (21 Seater)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="bookingPassengers" class="booking-form-label">Number of Passengers</label>
+                                        <select class="form-select booking-form-control" id="bookingPassengers" required>
+                                            <option value="1">1 Passenger</option>
+                                            <option value="2">2 Passengers</option>
+                                            <option value="3">3 Passengers</option>
+                                            <option value="4">4 Passengers</option>
+                                            <option value="5-7">5 to 7 Passengers</option>
+                                            <option value="8-14">8 to 14 Passengers</option>
+                                            <option value="15+">More than 15 Passengers</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="bookingLuggage" class="booking-form-label">Estimated Baggage Bags</label>
+                                        <select class="form-select booking-form-control" id="bookingLuggage">
+                                            <option value="0">No luggage</option>
+                                            <option value="1-2">1 to 2 Bags</option>
+                                            <option value="3-4">3 to 4 Bags</option>
+                                            <option value="5-8">5 to 8 Bags</option>
+                                            <option value="9+">More than 9 Bags</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="booking-form-navigation">
+                                    <div></div> <!-- spacer -->
+                                    <button type="button" class="btn btn-gold-solid btn-step-next py-3 px-5">Continue to Journey Details <i class="fas fa-chevron-right ms-2"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- STEP 2: Journey Locations & Time -->
+                            <div class="booking-form-step">
+                                <h4 class="text-dark fw-bold mb-4 font-heading border-bottom pb-2">Step 2: Journey Details</h4>
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <label for="pickupAddress" class="booking-form-label">Pickup Address / Location</label>
+                                        <input type="text" class="form-control booking-form-control" id="pickupAddress" placeholder="e.g. Airport Terminals, Hotel Name, Residence" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="dropAddress" class="booking-form-label">Drop-off Destination Address</label>
+                                        <input type="text" class="form-control booking-form-control" id="dropAddress" placeholder="e.g. Temple complex, Corporate park, Outstation city" required>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <label class="booking-form-label d-block">Custom Multi-Stop Route (Enroute Stopovers)</label>
+                                        <p class="text-muted small mb-3">Add multiple via-points to your journey. We will calculate the total route tariff accordingly (e.g. Tirupati &rarr; Srikalahasti &rarr; Kanipakam &rarr; Mandapalli &rarr; Tirupati).</p>
+                                        <div id="stopoverContainer" class="d-flex flex-column gap-2 mb-2">
+                                            <!-- Dynamic stopovers will be appended here -->
+                                        </div>
+                                        <button type="button" class="btn btn-outline-dark btn-sm rounded-5 px-3 mb-3" id="addStopoverBtn">
+                                            <i class="fas fa-plus me-1"></i> Add Stopover / Via Point
+                                        </button>
+                                    </div>
+                                    <div class="col-md-12 mb-2" id="tariffEstimateCard" style="display:none;">
+                                        <div class="p-4 rounded-3 border border-secondary-subtle" style="background-color: rgba(11, 31, 58, 0.03); border-radius: 12px !important;">
+                                            <h5 class="font-heading fw-bold mb-2 text-dark"><i class="fas fa-calculator text-warning me-2"></i> Live Tariff Estimate</h5>
+                                            <div class="row g-2">
+                                                <div class="col-sm-6 text-muted small">Est. Total Distance: <span class="fw-bold text-dark fs-6" id="estDistance">100 km</span></div>
+                                                <div class="col-sm-6 text-muted small">Est. Ride Cost: <span class="fw-bold text-warning font-heading fs-5" id="estCost">₹1,400</span></div>
+                                            </div>
+                                            <div class="text-muted small mt-2" style="font-size:0.75rem;">*Note: Excludes state border permits, tolls, and parking charges. Outstation rides require a minimum daily average.</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="pickupDate" class="booking-form-label">Travel / Pickup Date</label>
+                                        <input type="date" class="form-control booking-form-control" id="pickupDate" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="pickupTime" class="booking-form-label">Travel / Pickup Time</label>
+                                        <input type="time" class="form-control booking-form-control" id="pickupTime" required>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <label class="booking-form-label d-block">Travel Scope</label>
+                                        <div class="form-check form-check-inline mt-2">
+                                            <input class="form-check-input" type="radio" name="travelScope" id="scopeLocal" value="local" checked>
+                                            <label class="form-check-label text-muted" for="scopeLocal">Local (Within City Limit)</label>
+                                        </div>
+                                        <div class="form-check form-check-inline mt-2">
+                                            <input class="form-check-input" type="radio" name="travelScope" id="scopeOutstation" value="outstation">
+                                            <label class="form-check-label text-muted" for="scopeOutstation">Outstation (Multi-city drive)</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="booking-form-navigation">
+                                    <button type="button" class="btn btn-white-outline text-dark border-secondary btn-step-prev py-3 px-4"><i class="fas fa-chevron-left me-2"></i> Previous Step</button>
+                                    <button type="button" class="btn btn-gold-solid btn-step-next py-3 px-5">Continue to Contact Details <i class="fas fa-chevron-right ms-2"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- STEP 3: Passenger Information -->
+                            <div class="booking-form-step">
+                                <h4 class="text-dark fw-bold mb-4 font-heading border-bottom pb-2">Step 3: Confirm Passenger & Contact Info</h4>
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <label for="passengerName" class="booking-form-label">Primary Passenger Name</label>
+                                        <input type="text" class="form-control booking-form-control" id="passengerName" placeholder="Full name (e.g. Ramesh Kumar)" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="passengerPhone" class="booking-form-label">Phone Number</label>
+                                        <input type="tel" class="form-control booking-form-control" id="passengerPhone" placeholder="+91 98765 43210" required>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <label for="passengerEmail" class="booking-form-label">Email Address</label>
+                                        <input type="email" class="form-control booking-form-control" id="passengerEmail" placeholder="name@domain.com" required>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <label for="bookingNotes" class="booking-form-label">Special Travel Notes / Requests</label>
+                                        <textarea class="form-control booking-form-control" id="bookingNotes" rows="4" placeholder="Mention VIP Darshan request, baby seat setup, flight number coordinates..."></textarea>
+                                    </div>
+                                </div>
+                                <div class="booking-form-navigation">
+                                    <button type="button" class="btn btn-white-outline text-dark border-secondary btn-step-prev py-3 px-4"><i class="fas fa-chevron-left me-2"></i> Previous Step</button>
+                                    <button type="submit" class="btn btn-gold-solid py-3 px-5">Request Booking Confirmation <i class="fas fa-check-circle ms-2"></i></button>
+                                </div>
+                            </div>
+
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Success Modal Overlay -->
+    <div class="success-modal" id="successModal">
+        <div class="success-modal-content" style="max-width: 550px;">
+            <div class="success-icon-box">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="mb-2 text-dark">Request Registered Successfully</h3>
+            <p class="text-muted mb-4 small">Your travel request has been logged. Our elite concierge team will connect with you within 15 minutes.</p>
+            
+            <!-- Booking Details Summary Panel -->
+            <div class="booking-summary-box mb-4 text-start p-3 rounded" style="background-color: var(--supporting-light); border: 1px solid var(--supporting-gray); font-size:0.88rem;">
+                <h5 class="fw-bold mb-3 font-heading border-bottom pb-2 text-dark" style="font-size:1rem;"><i class="fas fa-file-invoice text-warning me-2"></i> Booking Summary</h5>
+                <div class="row g-2 text-muted">
+                    <div class="col-sm-5 fw-bold text-dark">Passenger Name:</div><div class="col-sm-7 text-dark" id="summaryName">-</div>
+                    <div class="col-sm-5 fw-bold text-dark">Phone Number:</div><div class="col-sm-7 text-dark" id="summaryPhone">-</div>
+                    <div class="col-sm-5 fw-bold text-dark">Service details:</div><div class="col-sm-7 text-dark" id="summaryServiceVehicle">-</div>
+                    <div class="col-sm-5 fw-bold text-dark">Pickup Location:</div><div class="col-sm-7 text-dark" id="summaryPickup">-</div>
+                    <div class="col-sm-5 fw-bold text-dark">Travel Route:</div><div class="col-sm-7 text-dark" id="summaryRoute">-</div>
+                    <div class="col-sm-5 fw-bold text-dark">Pickup Date / Time:</div><div class="col-sm-7 text-dark" id="summaryTime">-</div>
+                    <div class="col-sm-5 fw-bold text-dark font-heading fw-bold">Est. Total Tariff:</div><div class="col-sm-7 fw-bold text-warning font-heading fs-6" id="summaryCost">-</div>
+                </div>
+            </div>
+
+            <button type="button" class="btn btn-gold-solid px-5" id="closeSuccessBtn">Confirm & Done</button>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer-premium">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand navbar-brand-premium m-0 p-0" href="index.html">
+                        SSP <span>Travels</span>
+                    </a>
+                    <p class="footer-brand-desc">A premium luxury travel agency specializing in pilgrimage tours, corporate commute solutions, customizable vacation packages, and professional airport transfers across India.</p>
+                    <div class="contact-socials">
+                        <a href="#" class="contact-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="packages.html"><i class="fas fa-chevron-right"></i> Packages</a></li>
+                        <li><a href="fleet.html"><i class="fas fa-chevron-right"></i> Our Fleet</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Tour Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Pilgrimage VIP Packages</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Airport Commute Solutions</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Corporate Transport Portal</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Customized Family Trips</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Wedding Group Fleet</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Reach Us</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>SSP Travels HQ, Elite Block, Jubilee Hills Road, Hyderabad, Telangana, 500033</p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="tel:+919876543211">+91 98765 43211</a></p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p><a href="mailto:bookings@ssptravels.com">bookings@ssptravels.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="m-0">&copy; 2026 SSP Travels. All Rights Reserved. Designed for Luxury Travel Comfort.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="footer-bottom-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="index.html#faqSection">FAQs</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="whatsapp-float" aria-label="Chat with SSP Travels on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js?v=1.1"></script>
+</body>
+</html>

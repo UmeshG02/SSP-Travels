@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the luxury vehicle fleet of SSP Travels. Hire high-end Sedans, SUVs, Innova Crysta, and Tempo Travellers with detailed specifications and tariffs.">
+    <title>Our Fleet | SSP Travels - Luxury Vehicle Specifications</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">SSP <span>Travels</span></div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand navbar-brand-premium" href="index.html" id="navBrandLogo">
+                SSP <span>Travels</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <div class="toggler-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" id="navLinkHome">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" id="navLinkAbout">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html" id="navLinkServices">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="packages.html" id="navLinkPackages">Tour Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="fleet.html" id="navLinkFleet">Fleet</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html" id="navLinkGallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html" id="navLinkContact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-nav-book" href="booking.html" id="navBtnBook">Book a Ride</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer Offcanvas Navigation -->
+    <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header border-bottom border-secondary-subtle py-4">
+            <h5 class="offcanvas-title text-white" id="offcanvasNavbarLabel">SSP <span style="color:#D4AF37;">Travels</span></h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="index.html" id="mobNavLinkHome">Home</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="about.html" id="mobNavLinkAbout">About Us</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="services.html" id="mobNavLinkServices">Our Services</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="packages.html" id="mobNavLinkPackages">Tour Packages</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link active" href="fleet.html" id="mobNavLinkFleet">Our Fleet</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="gallery.html" id="mobNavLinkGallery">Gallery</a>
+                </li>
+                <li class="nav-item my-2">
+                    <a class="nav-link" href="contact.html" id="mobNavLinkContact">Contact Us</a>
+                </li>
+                <li class="nav-item mt-4">
+                    <a class="btn btn-nav-book w-100 m-0" href="booking.html" id="mobNavLinkBook">Book Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Inner Page Hero Banner -->
+    <section class="inner-hero-section">
+        <div class="inner-hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=1920" class="inner-hero-bg" alt="SSP Travels Fleet">
+        <div class="container inner-hero-content" data-aos="fade-right">
+            <h1 class="inner-hero-title">Our Premium <span>Fleet Lineup</span></h1>
+            <ul class="breadcrumb-custom">
+                <li class="breadcrumb-item-custom"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-separator"><i class="fas fa-chevron-right"></i></li>
+                <li class="breadcrumb-item-custom active">Our Fleet</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Fleet Detailed Cards -->
+    <section class="section-premium bg-white">
+        <div class="container">
+            <div class="row g-5">
+                
+                <!-- Vehicle 1: Executive Sedan -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 shadow border-0 overflow-hidden rounded-4">
+                        <div class="p-4 bg-light text-center" style="height: 250px; display:flex; align-items:center; justify-content:center;">
+                            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=600" class="img-fluid object-fit-contain" style="max-height:100%;" alt="Executive Sedan">
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="font-heading fw-extrabold mb-1">Executive Sedan</h3>
+                            <span class="text-warning fw-bold text-uppercase d-block mb-3" style="font-size:0.80rem; letter-spacing:1px;">Dzire / Etios / Accent</span>
+                            <p class="text-muted small mb-4">Perfect for airport commute runs, small corporate schedules, or solo leisure trips. Features high-quality sound systems and spacious seat configurations.</p>
+                            
+                            <table class="table table-borderless table-sm mb-4">
+                                <tbody>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-users text-warning me-2"></i> Passengers</td><td>Up to 4 Max</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-suitcase text-warning me-2"></i> Luggage Capacity</td><td>2 Medium Bags</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-wind text-warning me-2"></i> Air Conditioning</td><td>Full Cabin AC</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-wifi text-warning me-2"></i> Connected Amenities</td><td>Wi-Fi & Charging Available</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-money-bill-wave text-warning me-2"></i> Outstation Base Rate</td><td>₹14 / Km onwards</td></tr>
+                                </tbody>
+                            </table>
+                            
+                            <div class="d-flex align-items-center justify-content-between pt-3 border-top">
+                                <span class="text-muted small">Min. 250km / day limit</span>
+                                <a href="booking.html?vehicle=sedan" class="btn btn-gold-solid py-2 px-4 rounded-5">Book Sedan</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 2: Comfort SUV -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 shadow border-0 overflow-hidden rounded-4">
+                        <div class="p-4 bg-light text-center" style="height: 250px; display:flex; align-items:center; justify-content:center;">
+                            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=600" class="img-fluid object-fit-contain" style="max-height:100%;" alt="Comfort SUV">
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="font-heading fw-extrabold mb-1">Comfort SUV</h3>
+                            <span class="text-warning fw-bold text-uppercase d-block mb-3" style="font-size:0.80rem; letter-spacing:1px;">Ertiga / Marazzo</span>
+                            <p class="text-muted small mb-4">Highly recommended for weekend group vacations, larger airport transits, or highway runs. Spacious second and third row configurations.</p>
+                            
+                            <table class="table table-borderless table-sm mb-4">
+                                <tbody>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-users text-warning me-2"></i> Passengers</td><td>Up to 6 Max</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-suitcase text-warning me-2"></i> Luggage Capacity</td><td>3 Medium Bags</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-wind text-warning me-2"></i> Air Conditioning</td><td>Dual AC systems</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-wifi text-warning me-2"></i> Connected Amenities</td><td>Wi-Fi & Charging Available</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-money-bill-wave text-warning me-2"></i> Outstation Base Rate</td><td>₹18 / Km onwards</td></tr>
+                                </tbody>
+                            </table>
+                            
+                            <div class="d-flex align-items-center justify-content-between pt-3 border-top">
+                                <span class="text-muted small">Min. 250km / day limit</span>
+                                <a href="booking.html?vehicle=suv" class="btn btn-gold-solid py-2 px-4 rounded-5">Book SUV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 3: Innova Crysta -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 shadow border-0 overflow-hidden rounded-4">
+                        <div class="p-4 bg-light text-center" style="height: 250px; display:flex; align-items:center; justify-content:center;">
+                            <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&q=80&w=600" class="img-fluid object-fit-contain" style="max-height:100%;" alt="Toyota Innova Crysta">
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="font-heading fw-extrabold mb-1">Toyota Innova Crysta</h3>
+                            <span class="text-warning fw-bold text-uppercase d-block mb-3" style="font-size:0.80rem; letter-spacing:1px;">Premium Luxury MUV</span>
+                            <p class="text-muted small mb-4">The ultimate standard of highway travel comfort in India. Captain chairs, separate climate zones, supreme suspension performance for smooth pilgrimage drives.</p>
+                            
+                            <table class="table table-borderless table-sm mb-4">
+                                <tbody>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-users text-warning me-2"></i> Passengers</td><td>Up to 7 Max</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-suitcase text-warning me-2"></i> Luggage Capacity</td><td>4 Large Bags</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-snowflake text-warning me-2"></i> Air Conditioning</td><td>Automated Climate Control</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-charging-station text-warning me-2"></i> Connected Amenities</td><td>USB Port Chargers & Wi-Fi</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-money-bill-wave text-warning me-2"></i> Outstation Base Rate</td><td>₹22 / Km onwards</td></tr>
+                                </tbody>
+                            </table>
+                            
+                            <div class="d-flex align-items-center justify-content-between pt-3 border-top">
+                                <span class="text-muted small">Min. 300km / day limit</span>
+                                <a href="booking.html?vehicle=innovacrysta" class="btn btn-gold-solid py-2 px-4 rounded-5">Book Innova</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 4: Tempo Traveller -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 shadow border-0 overflow-hidden rounded-4">
+                        <div class="p-4 bg-light text-center" style="height: 250px; display:flex; align-items:center; justify-content:center;">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=600" class="img-fluid object-fit-contain" style="max-height:100%;" alt="Premium Tempo Traveller">
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="font-heading fw-extrabold mb-1">Premium Tempo Traveller</h3>
+                            <span class="text-warning fw-bold text-uppercase d-block mb-3" style="font-size:0.80rem; letter-spacing:1px;">12 - 17 Seater Executive</span>
+                            <p class="text-muted small mb-4">Fitted with push-back seats, LCD screens, and dynamic roof ventilation. Outstanding choice for corporate retreat trips, pilgrimage tours, or family holiday circuits.</p>
+                            
+                            <table class="table table-borderless table-sm mb-4">
+                                <tbody>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-users text-warning me-2"></i> Passengers</td><td>Up to 14 Max</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-suitcase text-warning me-2"></i> Luggage Capacity</td><td>8 Large Bags</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-wind text-warning me-2"></i> Air Conditioning</td><td>Dual Roof AC ducts</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-tv text-warning me-2"></i> Connected Amenities</td><td>LCD screen player & audio kit</td></tr>
+                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-money-bill-wave text-warning me-2"></i> Outstation Base Rate</td><td>₹26 / Km onwards</td></tr>
+                                </tbody>
+                            </table>
+                            
+                            <div class="d-flex align-items-center justify-content-between pt-3 border-top">
+                                <span class="text-muted small">Min. 300km / day limit</span>
+                                <a href="booking.html?vehicle=tempotraveller" class="btn btn-gold-solid py-2 px-4 rounded-5">Book Traveller</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 5: Luxury Mini Coach -->
+                <div class="col-lg-12" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card shadow border-0 overflow-hidden rounded-4">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-lg-5 p-4 bg-light text-center" style="height: 300px; display:flex; align-items:center; justify-content:center;">
+                                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=600" class="img-fluid object-fit-contain" style="max-height:100%;" alt="Luxury Coach">
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="card-body p-4">
+                                    <h3 class="font-heading fw-extrabold mb-1">Luxury Mini Coach</h3>
+                                    <span class="text-warning fw-bold text-uppercase d-block mb-3" style="font-size:0.80rem; letter-spacing:1px;">21 Seater Luxury Bus</span>
+                                    <p class="text-muted small mb-4">Designed for wedding parties, large business conferences, or tourist teams. Contains complete seat adjustment systems, reading lights, air-suspension, and a high-fidelity cabin structure.</p>
+                                    
+                                    <div class="row">
+                                        <div class="col-sm-6">
+                                            <table class="table table-borderless table-sm mb-4">
+                                                <tbody>
+                                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-users text-warning me-2"></i> Passengers</td><td>21 Max</td></tr>
+                                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-suitcase text-warning me-2"></i> Luggage</td><td>12+ Bags</td></tr>
+                                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-wind text-warning me-2"></i> AC System</td><td>High Capacity Coach AC</td></tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <table class="table table-borderless table-sm mb-4">
+                                                <tbody>
+                                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-couch text-warning me-2"></i> Seating</td><td>Reclining Cushions</td></tr>
+                                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-microphone text-warning me-2"></i> Systems</td><td>Mic & Speaker Setup</td></tr>
+                                                    <tr class="text-muted"><td class="fw-bold"><i class="fas fa-money-bill-wave text-warning me-2"></i> Rate</td><td>₹35 / Km onwards</td></tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="d-flex align-items-center justify-content-between pt-3 border-top">
+                                        <span class="text-muted small">Min. 350km / day limit</span>
+                                        <a href="booking.html?vehicle=coach" class="btn btn-gold-solid py-2 px-4 rounded-5">Book Mini Coach</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Maintenance Standards -->
+    <section class="section-premium section-dark">
+        <div class="container text-center" data-aos="fade-up">
+            <span class="section-subtitle">Our Guarantee</span>
+            <h2 class="section-title text-white">Elite Maintenance Benchmarks</h2>
+            <p class="text-white-50 max-width-600 mx-auto mb-5">To guarantee high comfort and security standards, our fleet units go through a rigid inspection protocol before key journey allocations.</p>
+            
+            <div class="row g-4 text-start">
+                <div class="col-md-4">
+                    <div class="p-4 bg-white text-dark rounded-4 h-100">
+                        <div class="why-icon mb-3"><i class="fas fa-clipboard-check"></i></div>
+                        <h4 class="fw-bold mb-2">40-Point Pre-Trip Verification</h4>
+                        <p class="text-muted small mb-0">Tire pressure details, fluid configurations, brake check telemetry, electrical connections, and AC cooling capabilities are verified before booking dispatch.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white text-dark rounded-4 h-100">
+                        <div class="why-icon mb-3"><i class="fas fa-shield-virus"></i></div>
+                        <h4 class="fw-bold mb-2">Sanitization Protocol</h4>
+                        <p class="text-muted small mb-0">Cab dashboards, door handles, steering arrays, seat adjuster levers, and carpets are detailed and sanitised using dry steam before every pickup.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white text-dark rounded-4 h-100">
+                        <div class="why-icon mb-3"><i class="fas fa-wrench"></i></div>
+                        <h4 class="fw-bold mb-2">Regular OEM Servicing</h4>
+                        <p class="text-muted small mb-0">All our vehicles are serviced exclusively at authorized dealer workshops using official OEM parts to prevent transit breakdowns.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-premium">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand navbar-brand-premium m-0 p-0" href="index.html">
+                        SSP <span>Travels</span>
+                    </a>
+                    <p class="footer-brand-desc">A premium luxury travel agency specializing in pilgrimage tours, corporate commute solutions, customizable vacation packages, and professional airport transfers across India.</p>
+                    <div class="contact-socials">
+                        <a href="#" class="contact-social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="contact-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="packages.html"><i class="fas fa-chevron-right"></i> Packages</a></li>
+                        <li><a href="fleet.html"><i class="fas fa-chevron-right"></i> Our Fleet</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Tour Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Pilgrimage VIP Packages</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Airport Commute Solutions</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Corporate Transport Portal</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Customized Family Trips</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Wedding Group Fleet</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Reach Us</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>SSP Travels HQ, Elite Block, Jubilee Hills Road, Hyderabad, Telangana, 500033</p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="tel:+919876543211">+91 98765 43211</a></p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p><a href="mailto:bookings@ssptravels.com">bookings@ssptravels.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="m-0">&copy; 2026 SSP Travels. All Rights Reserved. Designed for Luxury Travel Comfort.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="footer-bottom-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="index.html#faqSection">FAQs</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="whatsapp-float" aria-label="Chat with SSP Travels on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js?v=1.1"></script>
+</body>
+</html>
